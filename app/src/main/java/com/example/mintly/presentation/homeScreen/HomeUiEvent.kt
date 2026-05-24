@@ -1,7 +1,6 @@
-package com.example.mintly.presentation.homePackage
+package com.example.mintly.presentation.homeScreen
 
 import com.example.mintly.room.Transaction
-import com.example.mintly.room.TransactionCategory
 
 sealed class HomeUiEvent {
 

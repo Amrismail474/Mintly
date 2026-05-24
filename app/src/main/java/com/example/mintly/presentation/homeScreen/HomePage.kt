@@ -1,11 +1,5 @@
-package com.example.mintly.presentation.homePackage
+package com.example.mintly.presentation.homeScreen
 
-import android.Manifest
-import android.app.Activity
-import android.content.Intent
-import android.speech.RecognizerIntent
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.repeatable
@@ -19,10 +13,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Call
@@ -35,22 +27,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.Tab
-import androidx.compose.material3.TabRow
-import androidx.compose.material3.TabRowDefaults
-import androidx.compose.material3.TabRowDefaults.tabIndicatorOffset
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -62,7 +45,6 @@ import com.example.mintly.R
 import com.example.mintly.navigation.RoutePages
 import com.example.mintly.room.Transaction
 import com.example.mintly.ui.theme.SfDisplay
-import kotlinx.coroutines.launch
 
 @Composable
 fun HomeScreen(
@@ -173,7 +155,7 @@ fun SummaryCard(
         Column(
             horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
-                text = stringResource(R.string.income),
+                text =  "stringResource(R.string.income)",
                 fontSize = 16.sp,
                 fontFamily = SfDisplay,
                 fontWeight = FontWeight.SemiBold,
@@ -303,7 +285,7 @@ fun TransactionCard(
                     horizontalArrangement = Arrangement.Start,
                      verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text = "Amount: ",
+                        text = "Amount: "  ,
                         fontSize = 16.sp,
                         fontFamily = SfDisplay,
                         fontWeight = FontWeight.SemiBold,
@@ -311,7 +293,7 @@ fun TransactionCard(
                         lineHeight = 20.sp
                     )
                     Text(
-                        text = transaction.amount.toString(),
+                        text = "₦%,.2f".format(transaction.amount),
                         fontSize = 14.sp,
                         fontFamily = SfDisplay,
                         fontWeight = FontWeight.Medium,

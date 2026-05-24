@@ -7,10 +7,10 @@ import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import androidx.navigation.navigation
-import com.example.mintly.presentation.AddPage.AddPageViewModel
-import com.example.mintly.presentation.AddPage.AddTransactionScreen
-import com.example.mintly.presentation.homePackage.HomeScreen
-import com.example.mintly.presentation.homePackage.HomeViewModel
+import com.example.mintly.presentation.AddScreen.AddPageViewModel
+import com.example.mintly.presentation.AddScreen.AddTransactionScreen
+import com.example.mintly.presentation.homeScreen.HomeScreen
+import com.example.mintly.presentation.homeScreen.HomeViewModel
 
 
 

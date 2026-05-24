@@ -1,4 +1,4 @@
-package com.example.mintly.presentation.AddPage
+package com.example.mintly.presentation.AddScreen
 
 import com.example.mintly.room.TransactionAccount
 import com.example.mintly.room.TransactionCategory
