@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "288174354991",
+    "project_id": "testingapp-1fefa",
+    "storage_bucket": "testingapp-1fefa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288174354991:android:923d46c65fa1a76f93ccda",
+        "android_client_info": {
+          "package_name": "com.example.mintly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSHt-knqJKO5FfaoW7qxUY62L6ZIYLQLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288174354991:android:de913cbbf101782293ccda",
+        "android_client_info": {
+          "package_name": "com.example.testingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSHt-knqJKO5FfaoW7qxUY62L6ZIYLQLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
